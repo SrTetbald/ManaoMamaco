@@ -1,0 +1,16 @@
+.dropdown {
+    position: relative;
+}
+.dropdown-image {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    width: 200px; /* Adjust size as needed */
+    border: 1px solid #ccc;
+    z-index: 1000;
+}
+
+.show {
+    display: block;
+}
